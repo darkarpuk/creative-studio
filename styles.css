@@ -1,0 +1,235 @@
+/* Кастомные стили для Creative Studio */
+:root {
+  --primary-color: #6c63ff;
+  --secondary-color: #4d44b5;
+  --accent-color: #ff6584;
+  --text-color: #2d3436;
+  --light-bg: #f7f7ff;
+}
+
+html {
+  scroll-behavior: smooth; /* Плавная прокрутка */
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+body {
+  overflow-x: hidden; /* Скрываем горизонтальную прокрутку */
+  margin: 0;
+  padding: 0;
+  background-color: var(--light-bg); /* Используем переменную для фона */
+  color: var(--text-color); /* Используем переменную для текста */
+  line-height: 1.6; /* Улучшенная читаемость */
+}
+
+/* Переопределяем основной цвет Bootstrap */
+.bg-primary {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--secondary-color) 100%
+  ) !important;
+}
+
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+/* Стили для основных кнопок с градиентом */
+.btn-primary {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--secondary-color) 100%
+  );
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(
+    135deg,
+    var(--secondary-color) 0%,
+    var(--primary-color) 100%
+  );
+  transform: translateY(-2px); /* Эффект поднятия при наведении */
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-outline-primary {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.card {
+  border: none; /* Убираем стандартную рамку */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Добавляем тень */
+  transition: all 0.3s ease; /* Плавные переходы */
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Эффект поднятия при наведении */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); /* Усиленная тень */
+}
+
+.navbar-brand {
+  font-weight: 700; /* Жирный шрифт для логотипа */
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--accent-color) !important; /* Акцентный цвет при наведении */
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(108, 99, 255, 0.25);
+}
+
+.carousel-item {
+  background: white; /* Белый фон для слайдов */
+  border-radius: 8px; /* Скругленные углы */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Тень для глубины */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: var(--primary-color); /* Основной цвет для кнопок */
+  border-radius: 50%; /* Круглые кнопки */
+}
+
+.carousel-indicators button {
+  background-color: var(--primary-color); /* Основной цвет для индикаторов */
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: var(
+    --primary-color
+  ); /* Основной цвет для активного элемента */
+  color: white;
+}
+
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(108, 99, 255, 0.25); /* Тень при фокусе */
+}
+
+.nav-tabs .nav-link.active {
+  background-color: var(--primary-color); /* Основной цвет для активного таба */
+  border-color: var(--primary-color); /* Цвет границы */
+  color: white; /* Белый текст */
+}
+
+.nav-tabs .nav-link:hover {
+  border-color: var(--primary-color); /* Цвет границы при наведении */
+  color: var(--primary-color); /* Основной цвет текста */
+}
+
+.modal-content {
+  border: none; /* Убираем стандартную рамку */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Тень для модального окна */
+}
+
+.filter-item {
+  transition: all 0.3s ease; /* Плавные переходы для элементов */
+}
+
+.filter-item:hover {
+  transform: translateY(-5px); /* Эффект поднятия при наведении */
+}
+
+.rounded-circle {
+  border: 3px solid var(--accent-color); /* Акцентная рамка */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Тень для глубины */
+  transition: transform 0.3s ease; /* Плавное масштабирование */
+}
+
+.rounded-circle:hover {
+  transform: scale(1.05); /* Увеличение при наведении */
+}
+
+footer {
+  margin-top: auto; /* Прижимаем футер к низу */
+}
+
+.breadcrumb {
+  background-color: transparent; /* Прозрачный фон */
+  padding: 0; /* Убираем отступы */
+}
+
+.breadcrumb-item a {
+  color: var(--primary-color); /* Основной цвет для ссылок */
+  text-decoration: none; /* Убираем подчеркивание */
+}
+
+.breadcrumb-item a:hover {
+  color: var(--secondary-color); /* Вторичный цвет при наведении */
+}
+
+.breadcrumb-item.active {
+  color: var(--text-color); /* Цвет текста для активного элемента */
+}
+
+.progress {
+  background-color: #e9ecef; /* Светло-серый фон */
+  border-radius: 10px; /* Скругленные углы */
+}
+
+.progress-bar {
+  border-radius: 10px; /* Скругленные углы для полосы */
+  transition: width 0.6s ease; /* Плавная анимация заполнения */
+}
+
+/* Стили для планшетов и мобильных устройств (≤768px) */
+@media (max-width: 768px) {
+  .display-4 {
+    font-size: 2rem; /* Уменьшаем размер заголовка */
+  }
+
+  .lead {
+    font-size: 1rem; /* Уменьшаем размер подзаголовка */
+  }
+
+  .btn-lg {
+    padding: 0.75rem 1.5rem; /* Уменьшаем отступы кнопок */
+    font-size: 1rem; /* Уменьшаем размер шрифта */
+  }
+
+  .card-body {
+    padding: 1rem; /* Уменьшаем отступы в карточках */
+  }
+
+  .rounded-circle {
+    width: 120px !important; /* Уменьшаем размер аватаров */
+    height: 120px !important;
+  }
+}
+
+/* Стили для мобильных устройств (≤480px) */
+@media (max-width: 480px) {
+  .display-4 {
+    font-size: 1.75rem; /* Еще больше уменьшаем заголовок */
+  }
+
+  .container {
+    padding-left: 15px; /* Уменьшаем боковые отступы */
+    padding-right: 15px;
+  }
+
+  .btn-group {
+    flex-direction: column; /* Вертикальное расположение кнопок */
+  }
+
+  .btn-group .btn {
+    border-radius: 0.375rem !important;
+    margin-bottom: 0.5rem;
+  }
+}

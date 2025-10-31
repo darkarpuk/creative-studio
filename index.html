@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Подключаем Bootstrap 5 для адаптивной верстки и компонентов -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Creative Studio</title>
+  </head>
+  <body>
+    <!-- Навигационная панель Bootstrap с адаптивным меню -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+      <div class="container">
+        <!-- Логотип компании -->
+        <a class="navbar-brand" href="#">Creative Studio</a>
+
+        <!-- Кнопка бургер-меню для мобильных устройств -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Основное меню навигации -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Главная</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">О нас</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Услуги</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Контакты</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <!-- Главная секция с приветствием и призывом к действию -->
+      <section class="hero bg-primary text-white text-center py-5">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <!-- Основной заголовок страницы -->
+              <h1 class="display-4 fw-bold mb-4">
+                Добро пожаловать в Creative Studio
+              </h1>
+              <!-- Подзаголовок с описанием -->
+              <p class="lead mb-4">
+                Мы создаем уникальные цифровые решения для вашего бизнеса
+              </p>
+              <!-- Кнопка для открытия модального окна -->
+              <button
+                id="openModal"
+                class="btn btn-light btn-lg"
+                data-bs-toggle="modal"
+                data-bs-target="#myModal"
+              >
+                Узнать больше
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Модальное окно Bootstrap для дополнительной информации -->
+      <div
+        class="modal fade"
+        id="myModal"
+        tabindex="-1"
+        aria-labelledby="exampleModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <!-- Заголовок модального окна -->
+            <div class="modal-header">
+              <h5 class="modal-title" id="exampleModalLabel">
+                Начните свой проект с нами!
+              </h5>
+              <!-- Кнопка закрытия -->
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <!-- Основной контент модального окна -->
+            <div class="modal-body">
+              <p>
+                Мы предлагаем комплексные решения для вашего бизнеса, включая
+                веб-разработку, дизайн и маркетинг.
+              </p>
+              <p>Свяжитесь с нами, чтобы обсудить ваш проект.</p>
+            </div>
+            <!-- Кнопки действий в модальном окне -->
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                Закрыть
+              </button>
+              <button type="button" class="btn btn-primary">
+                Связаться с нами
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Секция услуг с табами Bootstrap -->
+      <section class="services container py-5">
+        <h2 class="text-center mb-5">Наши услуги</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <!-- Навигация по табам -->
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link active"
+                  id="web-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#web"
+                  type="button"
+                  role="tab"
+                >
+                  Веб-разработка
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="design-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#design"
+                  type="button"
+                  role="tab"
+                >
+                  Дизайн
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="marketing-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#marketing"
+                  type="button"
+                  role="tab"
+                >
+                  Маркетинг
+                </button>
+              </li>
+            </ul>
+            <!-- Контент табов -->
+            <div class="tab-content" id="myTabContent">
+              <!-- Таб веб-разработки (активный по умолчанию) -->
+              <div class="tab-pane fade show active" id="web" role="tabpanel">
+                <div class="p-4">
+                  <h3>Современная веб-разработка</h3>
+                  <p>
+                    Создаем быстрые, безопасные и удобные веб-приложения с
+                    использованием современных технологий.
+                  </p>
+                </div>
+              </div>
+              <!-- Таб дизайна -->
+              <div class="tab-pane fade" id="design" role="tabpanel">
+                <div class="p-4">
+                  <h3>Креативный дизайн</h3>
+                  <p>
+                    Разрабатываем уникальный дизайн, который выделит ваш бренд
+                    среди конкурентов.
+                  </p>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="marketing" role="tabpanel">
+                <div class="p-4">
+                  <h3>Эффективный маркетинг</h3>
+                  <p>
+                    Помогаем привлечь больше клиентов с помощью современных
+                    маркетинговых стратегий.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio container py-5">
+        <h2 class="text-center mb-5">Наши работы</h2>
+        <div class="row mb-4">
+          <div class="col-12 text-center">
+            <div class="btn-group" role="group">
+              <button class="btn btn-outline-primary active" data-filter="all">
+                Все работы
+              </button>
+              <button class="btn btn-outline-primary" data-filter="web">
+                Веб-сайты
+              </button>
+              <button class="btn btn-outline-primary" data-filter="design">
+                Дизайн
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 filter-item"
+            data-category="web"
+          >
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Корпоративный сайт</h5>
+                <p class="card-text">
+                  Современный дизайн с адаптивной версткой
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 filter-item"
+            data-category="design"
+          >
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Брендинг</h5>
+                <p class="card-text">Разработка фирменного стиля</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 filter-item"
+            data-category="web"
+          >
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Интернет-магазин</h5>
+                <p class="card-text">Полноценный e-commerce проект</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xl-3 col-lg-4 col-md-6 filter-item"
+            data-category="design"
+          >
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">UI/UX дизайн</h5>
+                <p class="card-text">
+                  Проектирование пользовательских интерфейсов
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials container py-5">
+        <h2 class="text-center mb-5">Отзывы наших клиентов</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <!-- Bootstrap Carousel -->
+            <div
+              id="testimonialCarousel"
+              class="carousel slide"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-indicators">
+                <button
+                  type="button"
+                  data-bs-target="#testimonialCarousel"
+                  data-bs-slide-to="0"
+                  class="active"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#testimonialCarousel"
+                  data-bs-slide-to="1"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#testimonialCarousel"
+                  data-bs-slide-to="2"
+                ></button>
+              </div>
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="text-center p-4">
+                    <h5>Иван Петров</h5>
+                    <p class="lead">
+                      "Отличная работа! Профессиональный подход и качественный
+                      результат. Команда проявила себя как настоящие специалисты
+                      своего дела."
+                    </p>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="text-center p-4">
+                    <h5>Мария Сидорова</h5>
+                    <p class="lead">
+                      "Сотрудничество было приятным и продуктивным. Все сроки
+                      были соблюдены, а результат превзошел ожидания.
+                      Рекомендую!"
+                    </p>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="text-center p-4">
+                    <h5>Алексей Иванов</h5>
+                    <p class="lead">
+                      "Быстро и качественно выполнили заказ. Отдельное спасибо
+                      за креативный подход и внимание к деталям. Будем
+                      сотрудничать и дальше!"
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide="prev"
+              >
+                <span class="carousel-control-prev-icon"></span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide="next"
+              >
+                <span class="carousel-control-next-icon"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq container py-5">
+        <h2 class="text-center mb-5">Часто задаваемые вопросы</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="accordion" id="faqAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq1"
+                  >
+                    Как начать работу с вами?
+                  </button>
+                </h2>
+                <div
+                  id="faq1"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Просто свяжитесь с нами через форму обратной связи или по
+                    телефону. Мы обсудим ваш проект и предложим оптимальное
+                    решение.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq2"
+                  >
+                    Сколько времени занимает разработка?
+                  </button>
+                </h2>
+                <div
+                  id="faq2"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Сроки зависят от сложности проекта. Обычно от 2 недель до
+                    нескольких месяцев. Мы всегда соблюдаем оговоренные сроки.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq3"
+                  >
+                    Какие технологии вы используете?
+                  </button>
+                </h2>
+                <div
+                  id="faq3"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Мы работаем с современным стеком технологий: React, Vue.js,
+                    Node.js, Python, и многими другими. Выбор зависит от
+                    требований проекта.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+          <p class="mb-0">All rights reserved. Creative Studio</p>
+        </div>
+      </footer>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
